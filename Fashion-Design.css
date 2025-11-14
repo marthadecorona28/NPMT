@@ -1,0 +1,53 @@
+h2 {
+      font-size: 24;
+      text-align: left;
+      font-family:'sans-serif';
+      font color:tomato;
+       text-shadow: 1px, 1px, 1px #white
+      
+      
+    }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px
+            color: #333;
+        }
+        .article-header {
+            font-size: 0.8em;
+            color: black;
+            margin-bottom: 10px;
+        }
+        .article-title {
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .article-content {
+            margin-bottom: 30px;
+        }
+        .article-footer {
+            font-size: 0.75em;
+            color: #888;
+        }
+        .image-container {
+            margin-bottom: 20px;
+        }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        .image-caption {
+            font-size: 0.9em;
+            color: #555;
+            
+        }
+  }
+        .image-caption1 {
+            font-size: 0.9em;
+            color: #555;
+            font-family: 'sans-serif':
+            
+        }
+
